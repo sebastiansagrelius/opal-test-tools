@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "SoYMzza6lQQh6vDp5yBJ29IVJt0J9bQ26kVNUG/xyGaYOEBLb5eBC8bJgzTbOk/I9vXPnUpJGFNKhOhKoakvhQ==",
+  "success": true,
+  "projectFilePath": "/Users/sebastian.sagrelius/projects/optimizely-opal/MyOpalCSharpTools/MyOpalCSharpTools.csproj",
+  "expectedPackageFiles": [
+    "/Users/sebastian.sagrelius/.nuget/packages/microsoft.bcl.asyncinterfaces/9.0.10/microsoft.bcl.asyncinterfaces.9.0.10.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/microsoft.openapi/1.2.3/microsoft.openapi.1.2.3.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/optimizelyopal.opaltoolssdk/0.1.0/optimizelyopal.opaltoolssdk.0.1.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/swashbuckle.aspnetcore/6.5.0/swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/swashbuckle.aspnetcore.swagger/6.5.0/swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.5.0/swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.5.0/swashbuckle.aspnetcore.swaggerui.6.5.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.buffers/4.5.1/system.buffers.4.5.1.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.io.pipelines/9.0.10/system.io.pipelines.9.0.10.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.text.encodings.web/9.0.10/system.text.encodings.web.9.0.10.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.text.json/9.0.10/system.text.json.9.0.10.nupkg.sha512",
+    "/Users/sebastian.sagrelius/.nuget/packages/system.threading.tasks.extensions/4.5.4/system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+  ],
+  "logs": []
+}
